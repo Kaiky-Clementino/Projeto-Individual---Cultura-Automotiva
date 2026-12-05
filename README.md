@@ -2,18 +2,18 @@
 
 <img src="public/assets/logo_branco.png" alt="Logo da Cultura Automotiva" width="220">
 
-# 🚗 Cultura Automotiva
+# Cultura Automotiva
 
 **Projeto Individual — Cultura Automotiva**
 
 Site e plataforma digital dedicados à cultura automotiva, com conteúdo sobre carros, eventos, encontros e comunidades — além de autenticação de usuários, favoritos e um dashboard com gráficos.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/)
-[![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chart.js&logoColor=white)](https://www.chartjs.org/)
-[![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange)](https://github.com/Kaiky-Clementino/Projeto-Individual---Cultura-Automotiva)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) 
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/) 
+[![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/) 
+[![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/) 
+[![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chart.js&logoColor=white)](https://www.chartjs.org/) 
+[![Status](https://img.shields.io/badge/Status-Concluido-orange)](https://github.com/Kaiky-Clementino/Projeto-Individual---Cultura-Automotiva)
 
 </div>
 
