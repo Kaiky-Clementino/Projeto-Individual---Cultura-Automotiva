@@ -3,8 +3,12 @@ var router = express.Router();
 
 var favoritoController = require("../controllers/favoritoController");
 
+router.get("/listar", function (req, res) {
+    favoritoController.listar(req, res);
+});
+
 router.get("/listar/:idUsuario", function (req, res) {
-    favoritoController.listarPorUsuario(req, res);
+    favoritoController.listarComFavoritos(req, res);
 });
 
 router.post("/favoritar", function (req, res) {

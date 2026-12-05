@@ -107,7 +107,7 @@
         function carregarCarros() {
             criarGrafico();
 
-            fetch(`/carros/listar/${sessionStorage.ID_USUARIO}`)
+            fetch(`/favoritos/listar/${sessionStorage.ID_USUARIO}`)
                 .then(resposta => resposta.json())
                 .then(listaCarros => {
                     carros = listaCarros;
